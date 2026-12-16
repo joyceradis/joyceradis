@@ -1,11 +1,30 @@
-# ENGINEERING / JOYCE RADIS
-## A public guide to the projects and how they are presented
+# Decisions behind the software
 
-**Physician-led systems · Clinical integrity · Product engineering**
+[Portfólio em português](https://github.com/joyceradis/) · [English overview](README.en.md) · [Project metadata](PROJECT_CARD.json)
 
-**[Machine-readable project identity](PROJECT_CARD.json)**
+## What happens when a record is incomplete?
 
-This page describes a presentation standard for the public portfolio. Each repository remains the authoritative source for its own code, requirements, evidence, and release status.
+**Emergency medicine · [Zera PS](https://github.com/joyceradis/ZeraPS)**  
+A template can prompt a question. A patient can answer it. Those are two different events. A [regression test](https://github.com/joyceradis/ZeraPS/blob/main/tests/clinical-template-safety.test.mjs) checks that the initial drafts avoid prefilled negative findings such as “nega” or “sem sinais”. The test covers the expressions it checks, so review of the final text still matters.
+
+**Ambulance operations · [MOOV](https://github.com/joyceradis/MOOV)**  
+If the last odometer reading is missing, distance remains unknown. If a trip lacks an intermediate timestamp, only intervals with both endpoints can be calculated. The [metric tests](https://github.com/joyceradis/MOOV/blob/main/tests/metrics.test.mjs) also check the denominator used for averages.
+
+**Medical expertise · [MedPer](https://github.com/joyceradis/MedPer)**  
+Two assignments about the same injury may ask different questions. The [method document](https://github.com/joyceradis/MedPer/blob/main/docs/MEDPER_METHOD.md) describes how the expert’s role, scope and questions guide the choice of method. It is a design specification. The [repository](https://github.com/joyceradis/MedPer) tracks implementation status.
+
+**Primary care · [Zera APS](https://github.com/joyceradis/Zera-APS)**  
+The reference data and the copy delivered to the browser must agree. The [integrity check](https://github.com/joyceradis/Zera-APS/blob/main/tests/test_integrity.py) compares them and checks rule identifiers. Clinical relevance and source updates require separate review.
+
+## More code to explore
+
+- [AuditorES](https://github.com/joyceradis/AuditorES) · Scope, period and source of municipal indicators in the [source register](https://github.com/joyceradis/AuditorES/blob/main/docs/fontes.md).
+- [Quem Votar?](https://github.com/joyceradis/Quem-Votar) · Public election data and the [data model](https://github.com/joyceradis/Quem-Votar/blob/main/docs/DATA_MODEL.md).
+- [EcoMaster Pro](https://github.com/joyceradis/EcoMasterPro) · Educational experiments in echocardiography.
+- [VoeTupper](https://github.com/joyceradis/VoeTupper) · Sales team workflows, role permissions and input validation in TypeScript.
+
+<details>
+<summary>Portfolio editorial guide</summary>
 
 ### 01 / Principles
 
@@ -16,7 +35,7 @@ This page describes a presentation standard for the public portfolio. Each repos
 | Source before derivative | a dashboard or generated artifact does not become a second source of truth |
 | Versioned decisions | document changes where their implementation actually lives |
 | Independent ownership | a collection of projects is not one giant repository |
-| Collaboration without competition | compare contributions on their merits; credit work and keep its provenance |
+| Collaboration without competition | compare contributions on their merits · credit work and keep its provenance |
 
 ### 02 / Repository presentation standard
 
@@ -55,10 +74,12 @@ This document is a **public editorial standard**, not an operational mandate for
 
 ### 07 / GitHub classification
 
-Topics describe a repository; issue/PR labels describe individual work. `PROJECT_CARD.json` is versioned descriptive metadata and does not configure either.
+Topics describe a repository · issue/PR labels describe individual work. `PROJECT_CARD.json` is versioned descriptive metadata and does not configure either.
 
-Reuse `documentation` and `enhancement`; add `security`, `model`, `research`, `tests`, `maintenance` or `integration` only where applicable. One priority (`priority:high`, `priority:normal`, `priority:low`) and one review state (`review:ready`, `review:reconcile`, `review:technical`) suffice. `status:rfc` identifies open research; `status:historical` requires evidence of historical or superseded scope. After merge, the native PR state is authoritative and temporary review labels can be removed.
+Reuse `documentation` and `enhancement` · add `security`, `model`, `research`, `tests`, `maintenance` or `integration` only where applicable. One priority (`priority:high`, `priority:normal`, `priority:low`) and one review state (`review:ready`, `review:reconcile`, `review:technical`) suffice. `status:rfc` identifies open research · `status:historical` requires evidence of historical or superseded scope. After merge, the native PR state is authoritative and temporary review labels can be removed.
 
 ---
 
-**Document provenance:** drafted in [PR #1](https://github.com/joyceradis/joyceradis/pull/1). This document describes editorial guidance; it does not imply that every repository follows this standard already.
+**Document provenance:** drafted in [PR #1](https://github.com/joyceradis/joyceradis/pull/1). This document describes editorial guidance · it does not imply that every repository follows this standard already.
+
+</details>

@@ -1,131 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joyceradis/joyceradis/main/profile-assets/joyce-header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joyceradis/joyceradis/main/profile-assets/joyce-header-light.svg">
-  <img alt="Dra. Joyce Radis — Medicine × Software" src="https://raw.githubusercontent.com/joyceradis/joyceradis/main/profile-assets/joyce-header-light.svg" width="100%">
-</picture>
+<img src="https://raw.githubusercontent.com/joyceradis/joyceradis/main/profile-assets/joyce-header-editorial-ecg.svg" width="100%" alt="Dra. Joyce Radis · Medicine × Software">
 
-<p align="center">
-  <strong>Brazilian Physician · CRM-ES 21188 · Emergency & Acute Care · Court-Appointed Medical Expert</strong><br>
-  Building clinical, operational and medico-legal systems from real-world workflows.
-</p>
+**Médica e perita judicial · CRM-ES 21188 · Brasil** &nbsp; [English](https://github.com/joyceradis/joyceradis/blob/main/README.en.md)
 
-<p align="center">
-  <a href="https://br.linkedin.com/in/drajoyceradis">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://drajoyceradis.com">Website</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:contato@drajoyceradis.com">Email</a>
-</p>
+No plantão, um campo em branco pode significar que ainda não fiz a pergunta. Na perícia, a data de um laudo pode ser diferente da data do fato. Desenvolvo software para preservar essas distinções na hora de registrar, revisar e decidir.
 
-**[PROJECTS](#02--projects)** &nbsp;·&nbsp; **[ENGINEERING](ENGINEERING.md)** &nbsp;·&nbsp; **[STACK](#04--stack)** &nbsp;·&nbsp; **[CONTACT](#07--contact)**
+[Contato](mailto:contato@drajoyceradis.com) · [LinkedIn](https://br.linkedin.com/in/drajoyceradis) · [Lattes](https://lattes.cnpq.br/5268386745999890) · [ORCID](https://orcid.org/0000-0002-5455-4119)
 
----
+## Projetos em destaque
 
-## 01 / WHOAMI
+**[MedPer](https://joyceradis.github.io/MedPer/) · Perícia médica**  
+Do quesito à conclusão, o percurso passa pelos autos, pela cronologia e pelo método. O protótipo organiza as etapas e deixa a fundamentação a cargo do perito.  
+[Abrir demonstração](https://joyceradis.github.io/MedPer/app.html) · [Método](https://github.com/joyceradis/MedPer/blob/main/docs/MEDPER_METHOD.md) · [Código](https://github.com/joyceradis/MedPer)
 
-I am a Brazilian physician (CRM-ES 21188) working in **emergency care** and as a **court-appointed medical expert**.
+**[Zera APS](https://joyceradis.github.io/Zera-APS/consulta.html) · Atenção primária**  
+Onde registrar cada item no e-SUS APS? Selecione **Diabetes** para ver os campos, critérios e códigos lado a lado. A consulta funciona sem acessar prontuários.  
+[Abrir consulta](https://joyceradis.github.io/Zera-APS/consulta.html) · [Fontes e critérios](https://github.com/joyceradis/Zera-APS/blob/main/docs/REFERENCIAS-E-QUALIDADE.md) · [Código](https://github.com/joyceradis/Zera-APS)
 
-I build software around problems I have actually met in clinical and medico-legal work.
+**[MOOV](https://joyceradis.github.io/MOOV/) · Gestão de ambulâncias**  
+Selecione uma ambulância na frota simulada para acompanhar os horários de cada etapa e localizar lacunas no registro da viagem. A posição no mapa é esquemática.  
+[Explorar a frota](https://joyceradis.github.io/MOOV/) · [Testes das métricas](https://github.com/joyceradis/MOOV/blob/main/tests/metrics.test.mjs) · [Código](https://github.com/joyceradis/MOOV)
 
-That usually means starting with the workflow itself: what happened, what is known, what is still uncertain, what needs a source, and what the software must never invent.
+## Outros projetos
 
-**Real workflow → clear rules → usable software.**
+- **[Zera PS](https://joyceradis.github.io/ZeraPS/)** organiza pendências, reavaliações e passagem de plantão. [Código](https://github.com/joyceradis/ZeraPS)
+- **[AuditorES](https://joyceradis.github.io/AuditorES/)** reúne indicadores, metas e documentos de saúde por município do Espírito Santo. [Fontes](https://github.com/joyceradis/AuditorES/blob/main/docs/fontes.md)
+- **[Quem Votar?](https://joyceradis.github.io/Quem-Votar/)** permite comparar candidaturas do Espírito Santo em 2026 e consultar a origem dos dados. [Código](https://github.com/joyceradis/Quem-Votar)
 
----
+[Como os projetos tratam dados incompletos](https://github.com/joyceradis/joyceradis/blob/main/ENGINEERING.md)
 
-## 02 / PROJECTS
+<sub>As demonstrações clínicas e periciais são protótipos para avaliação. Use apenas exemplos fictícios.</sub>
 
-**Each repository is a separate product or experiment.** This is a public portfolio, not an index of private workspaces or internal engineering materials. Follow each project's README for its source, implementation, tests and maturity.
-
-| Product | Category | Purpose / current scope |
-| --- | --- | --- |
-| **[Quem Votar?](https://github.com/joyceradis/Quem-Votar)** | Civic technology | Evidence-linked public electoral information; independent of health and personal tools. |
-| **[ZeraPS](https://github.com/joyceradis/ZeraPS)** | Emergency medicine | Clinical documentation and temporal workflow; development/validation, not certified bedside software. |
-| **[MedPer](https://github.com/joyceradis/MedPer)** | Medico-legal workflow | Structured forensic assessment, references and document preparation; distinct from the calculator toolkit. |
-| **[Kit do Perito](https://github.com/joyceradis/pericia-medica)** | Medico-legal tools | Standalone Balthazard and AIPE/Brasil calculators with methodological notes. |
-| **[EcoMaster Pro](https://github.com/joyceradis/EcoMasterPro)** | Educational product · commercial concept | Echocardiography education and structured references; subscription model is a *future possibility*, not a live service. |
-| **[Joyce · Estudos](https://github.com/joyceradis/Estudos-Dra-Joyce-Radis)** | Medical education · earlier implementation | Residency performance analytics, error tracking and adaptive review. |
-| **[AuditorES](https://github.com/joyceradis/AuditorES)** | Healthcare operations | Audit-oriented decision support and traceable operational information. |
-| **[VoeTupper](https://github.com/joyceradis/VoeTupper)** | Independent business software | CRM and workflow tools for a direct-sales team; not part of the clinical or academic products. |
-| **[JR · Professional website](https://github.com/joyceradis/JR)** | Professional presence | Source repository for the public professional website. |
-
-**Find existing code:** start with the product's README. Its implementation, documentation, tests and PR history belong to that repository. A portfolio entry does **not** imply interoperability or production readiness.
-
-### Public demonstrations
-
-[Quem Votar?](https://joyceradis.github.io/Quem-Votar/) · [ZeraPS](https://joyceradis.github.io/ZeraPS/) · [MedPer](https://joyceradis.github.io/MedPer/) · [Kit do Perito](https://joyceradis.github.io/pericia-medica/) · [VoeTupper](https://joyceradis.github.io/VoeTupper/) · [AuditorES](https://joyceradis.github.io/AuditorES/) · [EcoMaster Pro](https://joyceradis.github.io/EcoMasterPro/)
-
-<sub>Links lead to separately maintained demonstrations. Their presence is not an assertion of clinical validation, subscription availability or live third-party integrations.</sub>
-
----
-
-## 03 / RULES I KEEP EXPLICIT
-
-These are small rules, but they matter in clinical software:
-
-```text
-missing data     ≠ negative finding
-template         ≠ performed examination
-suggestion       ≠ clinical fact
-evidence         ≠ conclusion
-new information  ≠ old state rewritten
-automation       ≠ authority
-```
-
-I care about speed, but not at the cost of turning uncertainty into a false fact.
-
----
-
-## 04 / STACK
-
-Technologies used in the projects above.
-
-```text
-LANGUAGES        Python · JavaScript · TypeScript · HTML · CSS
-FRONTEND         React · Next.js · responsive web · PWA
-DATA / BACKEND   data pipelines · Supabase · JSON domain models · schema validation with Zod
-QUALITY          Vitest · Node.js test runner · type checking · GitHub Actions CI · CodeQL
-VISUALIZATION    Chart.js
-ENGINEERING      domain modeling · state/workflow design · authorization · safety-by-design
-```
-
-
----
-
-## 05 / CONTRIBUTION TELEMETRY
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joyceradis/joyceradis/output/contribution-telemetry-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joyceradis/joyceradis/output/contribution-telemetry.svg">
-  <img alt="Joyce Radis GitHub contribution telemetry" src="https://raw.githubusercontent.com/joyceradis/joyceradis/output/contribution-telemetry.svg" width="100%">
-</picture>
-
-
----
-
-## 06 / CURRENT INTERESTS
-
-I am currently interested in:
-
-- clinical workflow and documentation;
-- healthtech product development;
-- professional workflow automation;
-- medico-legal technology;
-- healthcare operations and decision support;
-- tools that return professional attention to the work that actually requires judgment.
-
-I like software that removes repetitive work without pretending to replace professional judgment.
-
----
-
-## 07 / CONTACT
-
-I am interested in conversations around **digital health, clinical software, healthcare operations, medico-legal technology and physician-led product development**.
-
-**LinkedIn:** [linkedin.com/in/drajoyceradis](https://br.linkedin.com/in/drajoyceradis)  
-**Website:** [drajoyceradis.com](https://drajoyceradis.com)  
-**Email:** [contato@drajoyceradis.com](mailto:contato@drajoyceradis.com)
-
-<sub>Public repositories are portfolio, evaluation and demonstration projects. Project-specific licensing, privacy and security terms apply.</sub>
-
-<!-- profile-readme: active -->
+**Colaboração** · Para conversar sobre saúde digital, perícia ou gestão em saúde, escreva para [contato@drajoyceradis.com](mailto:contato@drajoyceradis.com).
