@@ -22,6 +22,7 @@ Selecione uma ambulância na frota simulada para acompanhar os horários de cada
 
 ## Outros projetos
 
+- **[Endon](https://endon-preview.joyceradis.chatgpt.site/)** reúne referências de endocrinologia em oito áreas e um diário glicêmico fictício. [Abrir biblioteca](https://endon-preview.joyceradis.chatgpt.site/#/evidence)
 - **[Zera PS](https://joyceradis.github.io/ZeraPS/)** organiza pendências, reavaliações e passagem de plantão. [Código](https://github.com/joyceradis/ZeraPS)
 - **[AuditorES](https://joyceradis.github.io/AuditorES/)** reúne indicadores, metas e documentos de saúde por município do Espírito Santo. [Fontes](https://github.com/joyceradis/AuditorES/blob/main/docs/fontes.md)
 - **[Quem Votar?](https://joyceradis.github.io/Quem-Votar/)** permite comparar candidaturas do Espírito Santo em 2026 e consultar a origem dos dados. [Código](https://github.com/joyceradis/Quem-Votar)
