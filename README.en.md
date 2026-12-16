@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/joyceradis/joyceradis/main/profile-assets/joyce-header-editorial-ecg.svg" width="100%" alt="Dra. Joyce Radis · Medicine × Software">
 
 **Physician and court-appointed medical expert · Espírito Santo, Brazil · CRM-ES 21188**  
-[Português](https://github.com/joyceradis/) · [LinkedIn](https://br.linkedin.com/in/drajoyceradis) · [Lattes](https://lattes.cnpq.br/5268386745999890) · [ORCID](https://orcid.org/0000-0002-5455-4119)
+[Português](https://github.com/joyceradis/) · [Medical practice](https://joyceradis.github.io/inicio/) · [LinkedIn](https://br.linkedin.com/in/drajoyceradis) · [Lattes](https://lattes.cnpq.br/5268386745999890) · [ORCID](https://orcid.org/0000-0002-5455-4119)
 
 A blank field in an emergency chart may mean I haven't asked the question yet. A report may be signed long after the event it describes. I build software that keeps these distinctions visible when clinicians and medical experts review a case.
 

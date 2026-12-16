@@ -4,7 +4,7 @@
 
 No plantão, um campo em branco pode significar que ainda não fiz a pergunta. Na perícia, a data de um laudo pode ser diferente da data do fato. Desenvolvo software para preservar essas distinções na hora de registrar, revisar e decidir.
 
-[Contato](mailto:contato@drajoyceradis.com) · [LinkedIn](https://br.linkedin.com/in/drajoyceradis) · [Lattes](https://lattes.cnpq.br/5268386745999890) · [ORCID](https://orcid.org/0000-0002-5455-4119)
+[Site profissional](https://joyceradis.github.io/inicio/) · [Contato](mailto:contato@drajoyceradis.com) · [LinkedIn](https://br.linkedin.com/in/drajoyceradis) · [Lattes](https://lattes.cnpq.br/5268386745999890) · [ORCID](https://orcid.org/0000-0002-5455-4119)
 
 ## Projetos em destaque
 
